@@ -1,0 +1,1 @@
+Test file for the Syneris SYN-2599 pull request link check (TS-1).
